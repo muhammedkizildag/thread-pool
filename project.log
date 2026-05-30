@@ -1,0 +1,22 @@
+--- THREAD POOL LOG BASLANGICI ---
+SISTEM: Thread havuzu baslatiliyor...
+SISTEM: Kapatma (Shutdown) sinyali gonderiliyor...
+SISTEM: Worker Thread 13 kapandi.
+SISTEM: Worker Thread 12 kapandi.
+SISTEM: Worker Thread 9 kapandi.
+SISTEM: Worker Thread 14 kapandi.
+SISTEM: Worker Thread 8 kapandi.
+SISTEM: Worker Thread 16 kapandi.
+SISTEM: Worker Thread 10 kapandi.
+SISTEM: Worker Thread 5 kapandi.
+SISTEM: Worker Thread 6 kapandi.
+SISTEM: Worker Thread 7 kapandi.
+SISTEM: Worker Thread 2 kapandi.
+SISTEM: Worker Thread 15 kapandi.
+SISTEM: Worker Thread 4 kapandi.
+SISTEM: Worker Thread 3 kapandi.
+GOREV: Hash Hesaplama - Dosya: test2.txt, Hash: 4012466739145752003
+SISTEM: Worker Thread 11 kapandi.
+GOREV: Satir Sayma - Dosya: test1.txt, Satir: 3
+SISTEM: Worker Thread 1 kapandi.
+SISTEM: Program basariyla sonlandi.
